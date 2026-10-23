@@ -74,6 +74,7 @@ This work compares five motor configurations across operating conditions, provid
 
 | Project | What it does |
 | :-- | :-- |
+| **[Robot World Model Atlas](https://github.com/aitofound/awesome-robot-world-model)** | *From Prediction to Control: An Atlas of Robot World Models.* A survey companion organizing models, methods, and resources around prediction, robot learning, planning, control, and evaluation. |
 | **[ZIP-your-Research (ZYR)](https://arc0127.github.io/#projects)** | An **autoresearch** system connecting research questions with literature, experiments, proofs, code, writing, and figures. Final public snapshot: **v1.8.2 · 82 stars at archival**. Acquired; subsequent versions are closed source. |
 | **[Claim](https://github.com/ARC0127/Claim)** | Tools for research reasoning, evidence, and claim checking. [![GitHub stars](https://img.shields.io/github/stars/ARC0127/Claim?style=flat&label=Stars)](https://github.com/ARC0127/Claim/stargazers) |
 | **[Easy-Plot](https://github.com/ARC0127/Easy-Plot)** | A simpler way to work with language models on plotting. [![GitHub stars](https://img.shields.io/github/stars/ARC0127/Easy-Plot?style=flat&label=Stars)](https://github.com/ARC0127/Easy-Plot/stargazers) |
