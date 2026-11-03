@@ -18,7 +18,7 @@ I also work as an **Embodied AI Research Intern at Stellarnex Robotics（星际�
 ## News
 
 - **2 November 2026** — Our survey **[From Prediction to Control: A Survey of Closed-Loop World Models for Robot Learning](https://www.preprints.org/manuscript/202611.0078)** is now available as a **preprint**. I am a **co-first author**. [Companion repository](https://github.com/aitofound/awesome-robot-world-model)
-- **30 October 2026** — 🎉 Our paper **[Anchor-conditioned offline constrained reinforcement learning for energy-efficient operational intensification of BSM2 wastewater aeration control](https://doi.org/10.1016/j.psep.2026.109794)** was accepted in **Process Safety and Environmental Protection** and is now online.
+- **30 October 2026** — 🎉 Our paper **[Anchor-conditioned offline constrained reinforcement learning for energy-efficient operational intensification of BSM2 wastewater aeration control](https://doi.org/10.1016/j.psep.2026.109794)** was accepted in **Process Safety and Environmental Protection (IF: 7.9)** and is now online.
 - **October 2026** — Our new paper **[Directed Temporal Representations for Offline Visual Control](https://arxiv.org/abs/2610.08960)** is now on arXiv! DTRC learns directed temporal reaching costs from offline visual trajectories and uses goal-relative progress to train a policy that acts without test-time trajectory search. [Project page](https://chenyang-yuan.github.io/dtrc-project/) · [Code](https://github.com/Chenyang-Yuan/DTRC)
 - **September 2026** — 🎉 Our paper **[Fisher Decorator: Refining Flow Policy via a Local Transport Map](https://arxiv.org/abs/2604.17919)** was accepted at **NeurIPS 2026**!
 - **September 2026** — ZIP-your-Research's final public snapshot, **v1.8.2**, preserves our work on autoresearch. The project reached **82 stars** at archival; following its acquisition, subsequent development is closed source.
@@ -36,12 +36,12 @@ This survey asks what makes a world model useful to a robot: its predictions mat
 [Preprint](https://www.preprints.org/manuscript/202611.0078) · [Companion repository](https://github.com/aitofound/awesome-robot-world-model)
 
 **[Anchor-conditioned offline constrained reinforcement learning for energy-efficient operational intensification of BSM2 wastewater aeration control](https://doi.org/10.1016/j.psep.2026.109794)**  
-*Process Safety and Environmental Protection*, 109794 · **Accepted** · Online 30 October 2026 · **First author**  
+*Process Safety and Environmental Protection* · **IF: 7.9** · 109794 · **Accepted** · Online 30 October 2026 · **First author**  
 **Haoyu Wang**, Jingcheng Wang, Daye Yang, Shunyu Wu, Jun Rao, Chengtian Cui.
 
 This work reduces the operating cost of wastewater aeration while enforcing an effluent-ammonia constraint in Benchmark Simulation Model No. 2 (BSM2). We train four offline RL methods on fixed simulation data to coordinate oxygen transfer in reactors 3–5, then interpolate each learned policy with two feasible reference controllers. A finite grid of complete controllers is evaluated in the nonlinear simulator, selecting the lowest operating cost among those meeting the ammonia violation-time limit. Under the paper's fixed evaluation protocol, both reference choices produce zero ammonia violation for all 32 selected controllers. The lower-cost reference yields a 5.50% lower mean operational cost index than the high-aeration reference, while the latter yields a lower effluent quality index.
 
-[Paper](https://doi.org/10.1016/j.psep.2026.109794) · [Journal Impact Factor: 7.9](https://www.sciencedirect.com/journal/process-safety-and-environmental-protection) (publisher value checked 3 November 2026)
+[Paper](https://doi.org/10.1016/j.psep.2026.109794)
 
 **[Directed Temporal Representations for Offline Visual Control](https://arxiv.org/abs/2610.08960)**  
 arXiv, October 2026  
@@ -74,7 +74,7 @@ This work combines Gaussian-mixture policies, value estimates, and behavior supp
 ### 2026
 
 **[Energy-efficient high-precision electric seed metering system: achieving high-speed, high-precision seeding with low energy consumption](https://doi.org/10.1016/j.compag.2026.112221)**  
-*Computers and Electronics in Agriculture*, 254, 112221 · November 2026 issue  
+*Computers and Electronics in Agriculture* · **IF 2025: 10.3** · 254, 112221 · November 2026 issue  
 **Haoyu Wang**, Xiaoshuang Zhang, Li Yang, Dongxing Zhang, Tao Cui, Xiantao He, Jinsheng Mu, Lei Bao.
 
 This work develops high-speed, high-precision motor control for electric seed metering, improving speed regulation and disturbance rejection while reducing energy use.
@@ -82,7 +82,7 @@ This work develops high-speed, high-precision motor control for electric seed me
 ### 2024
 
 **[Comparative investigation and evaluation of electric-drive seed-metering systems across diverse speed ranges for enhanced high-precision seeding applications](https://doi.org/10.1016/j.compag.2024.108976)**  
-*Computers and Electronics in Agriculture*, 222, 108976 · July 2024  
+*Computers and Electronics in Agriculture* · **IF 2025: 10.3** · 222, 108976 · July 2024  
 **Haoyu Wang**, Li Yang, Dongxing Zhang, Tao Cui, Xiantao He, Tainpu Xiao, Hongsheng Li, Zhaohui Du, Chunji Xie.
 
 This work compares five motor configurations across operating conditions, providing experimental guidance for hardware selection in precision seeding and future agricultural automation.
