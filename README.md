@@ -17,6 +17,8 @@ I also work as an **Embodied AI Research Intern at Stellarnex Robotics（星际�
 
 ## News
 
+- **3 December 2026** — Our paper **[Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning](https://arxiv.org/abs/2612.05579)** is now available as an **arXiv preprint**. I am a **co-first author**. [Project page](https://agentic-ttpo.github.io/)
+- **26 November 2026** — Our paper **[Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation](https://arxiv.org/abs/2611.35981)** is now available as an **arXiv preprint**. [Code](https://github.com/illimit3/stage-robotics)
 - **2 November 2026** — Our survey **[From Prediction to Control: A Survey of Closed-Loop World Models for Robot Learning](https://www.preprints.org/manuscript/202611.0078)** is now available as a **preprint**. I am a **co-first author**. [Companion repository](https://github.com/aitofound/awesome-robot-world-model)
 - **30 October 2026** — 🎉 Our paper **[Anchor-conditioned offline constrained reinforcement learning for energy-efficient operational intensification of BSM2 wastewater aeration control](https://doi.org/10.1016/j.psep.2026.109794)** was accepted in **Process Safety and Environmental Protection (IF: 7.9)** and is now online.
 - **October 2026** — Our new paper **[Directed Temporal Representations for Offline Visual Control](https://arxiv.org/abs/2610.08960)** is now on arXiv! DTRC learns directed temporal reaching costs from offline visual trajectories and uses goal-relative progress to train a policy that acts without test-time trajectory search. [Project page](https://chenyang-yuan.github.io/dtrc-project/) · [Code](https://github.com/Chenyang-Yuan/DTRC)
@@ -25,6 +27,41 @@ I also work as an **Embodied AI Research Intern at Stellarnex Robotics（星际�
 - **June 2026** — I joined **Stellarnex Robotics** as an Embodied AI Research Intern, leading the VLA and world-model direction.
 
 ## Research
+
+**[Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning](https://arxiv.org/abs/2612.05579)**  
+arXiv preprint · 3 December 2026 · **Co-first author**  
+Wenxuan Yuan\*, **Haoyu Wang\***, Yiming Yang, Xiaohang Tang, Zhuo Sun, Xiaoyuan Cheng.  
+\* Equal contribution.
+
+This work uses agent-guided search to improve pretrained robot policies. An agent builds a simulator and uses execution feedback to search for local corrections to failed actions. A shared rubric guides evaluation and policy updates. We observe gains on LIBERO-Plus, RoboCasa, and RoboTwin 2.0, and on real-robot tasks. The updated policy runs independently at deployment.
+
+<details>
+<summary>中文介绍</summary>
+
+arXiv 预印本 · 2026 年 12 月 3 日 · **共同第一作者**
+
+这项工作利用智能体引导的搜索改进预训练机器人策略。智能体构建仿真环境，根据执行反馈搜索失败动作的局部修正，并用统一的评价准则评估修正、更新策略。我们在 LIBERO-Plus、RoboCasa、RoboTwin 2.0 和真机操作任务中观察到性能提升。更新后的策略可在部署时独立运行。
+
+</details>
+
+[Preprint](https://arxiv.org/abs/2612.05579) · [Project page](https://agentic-ttpo.github.io/)
+
+**[Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation](https://arxiv.org/abs/2611.35981)**  
+arXiv preprint · 26 November 2026 · **Second author**  
+Yuchen Sun, **Haoyu Wang**, Hang Zhang, Qihang Yan, Qi Jia, Guangtao Zhai.
+
+This work introduces STAGE, a framework for coordinating a vision-language-action (VLA) policy and Code-as-Policy programs on long-horizon manipulation tasks. A vision-language model plans the stages and switches executors as needed. STAGE retains VLA context across handoffs within a stage and initializes it from the current observation when a new stage begins. On RoboCasa365 and LIBERO-PRO, STAGE outperforms standalone executors and strong agentic baselines.
+
+<details>
+<summary>中文介绍</summary>
+
+arXiv 预印本 · 2026 年 11 月 26 日 · **第二作者**
+
+这项工作提出 STAGE，在长时程操作任务中协调视觉语言动作（VLA）策略与 Code-as-Policy 程序。视觉语言模型根据任务进展规划阶段，并按需切换执行器。STAGE 在同一阶段内切换执行器时保留 VLA 上下文，进入新阶段时根据当前观测重新初始化。在 RoboCasa365 和 LIBERO-PRO 上，STAGE 的表现优于单独运行的执行器和多种有竞争力的智能体基线。
+
+</details>
+
+[Preprint](https://arxiv.org/abs/2611.35981) · [Code](https://github.com/illimit3/stage-robotics)
 
 **[From Prediction to Control: A Survey of Closed-Loop World Models for Robot Learning](https://www.preprints.org/manuscript/202611.0078)**  
 Preprints.org · Review preprint · 2 November 2026 · **Co-first author**  
